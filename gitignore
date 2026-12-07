@@ -1,0 +1,18 @@
+# Blender: backup automatici
+*.blend1
+*.blend2
+
+# File .fbx esportati: si rigenerano dal .blend
+Export/
+
+# Unreal Engine: cartelle generate automaticamente
+Unreal/*/Binaries/
+Unreal/*/Intermediate/
+Unreal/*/Saved/
+Unreal/*/DerivedDataCache/
+Unreal/*/.vs/
+Unreal/*/*.sln
+
+# Windows
+Thumbs.db
+desktop.ini
